@@ -1,5 +1,5 @@
 # BALLERMETER App
-
+ contact me to shre full code!!!!!!!!!!
 BALLERMETER is a football performance and analytics app concept designed to help players, coaches, and scouts evaluate player performance.
 
 ## Features
